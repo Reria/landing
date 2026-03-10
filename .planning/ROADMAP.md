@@ -28,7 +28,9 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. All Russian-language placeholder text for every section exists in a single `content/index.ts` file
   3. Global CSS design tokens (colors, typography, spacing) are defined and applied to the base document
   4. Directory structure (`sections/`, `ui/`, `content/`, `hooks/`) exists and matches the intended architecture
-**Plans**: TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Vite project, create typed content module, define design tokens
 
 ### Phase 2: UI Primitives
 **Goal**: Shared UI components exist and are individually verifiable before any section consumes them
@@ -67,11 +69,11 @@ Decimal phases appear between their surrounding integers in numeric order.
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/1 | Planning complete | - |
 | 2. UI Primitives | 0/TBD | Not started | - |
 | 3. Sections | 0/TBD | Not started | - |
 | 4. Assembly and Deploy | 0/TBD | Not started | - |
