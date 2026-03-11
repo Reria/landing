@@ -1,0 +1,19 @@
+@use './styles/variables' as *;
+
+.foundation-ready {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  h1 {
+    color: $brand-navy;
+    font-family: $font-heading;
+  }
+
+  p {
+    color: $brand-gold;
+  }
+}
