@@ -13,7 +13,7 @@ A four-phase build that starts from the dependency tree bottom and works up: con
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - Project scaffold, design tokens, and centralized Russian-language content
-- [ ] **Phase 2: UI Primitives** - Shared stateless components consumed by all sections
+- [x] **Phase 2: UI Primitives** - Shared stateless components consumed by all sections
 - [ ] **Phase 3: Sections** - All seven page sections with responsive mobile-first layout
 - [ ] **Phase 4: Assembly and Deploy** - App.tsx wiring, final checks, Cloudflare Pages deployment
 
@@ -41,12 +41,12 @@ Plans:
   2. A hamburger menu appears on mobile and toggles open/closed showing the same navigation links
   3. Button, Card, SectionWrapper, and MessengerButtons components render correctly in isolation with their prop variants
   4. The layout is verifiably responsive: no horizontal overflow at 375px viewport width
-**Plans:** 3/4 plans executed
+**Plans:** 4/4 plans executed
 Plans:
-- [ ] 02-01-PLAN.md — Install Vitest + RTL, configure SCSS loadPaths, add $header-height token
-- [ ] 02-02-PLAN.md — Header component with sticky nav, hamburger menu, and accessibility
-- [ ] 02-03-PLAN.md — Stateless UI primitives (Button, Card, SectionWrapper, MessengerButtons)
-- [ ] 02-04-PLAN.md — Wire test harness and visual verification checkpoint
+- [x] 02-01-PLAN.md — Install Vitest + RTL, configure SCSS loadPaths, add $header-height token
+- [x] 02-02-PLAN.md — Header component with sticky nav, hamburger menu, and accessibility
+- [x] 02-03-PLAN.md — Stateless UI primitives (Button, Card, SectionWrapper, MessengerButtons)
+- [x] 02-04-PLAN.md — Wire test harness and visual verification checkpoint
 
 ### Phase 3: Sections
 **Goal**: Every page section is fully implemented, displays correct placeholder content, and works on mobile and desktop
@@ -79,6 +79,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete | 2026-03-11 |
-| 2. UI Primitives | 3/4 | In Progress|  |
+| 2. UI Primitives | 4/4 | Complete | 2026-03-11 |
 | 3. Sections | 0/TBD | Not started | - |
 | 4. Assembly and Deploy | 0/TBD | Not started | - |
