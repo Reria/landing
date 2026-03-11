@@ -11,7 +11,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [ ] **LAYOUT-01**: Sticky header с навигацией по секциям через anchor-ссылки
 - [ ] **LAYOUT-02**: Mobile-first адаптивная верстка (десктоп + мобильные устройства)
-- [ ] **LAYOUT-03**: Профессиональный сдержанный дизайн, подходящий юридической тематике
+- [x] **LAYOUT-03**: Профессиональный сдержанный дизайн, подходящий юридической тематике
 - [ ] **LAYOUT-04**: Бургер-меню на мобильных устройствах
 
 ### Hero Section
@@ -47,8 +47,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Content
 
-- [ ] **TEXT-01**: Весь контент на русском языке (placeholder-текст)
-- [ ] **TEXT-02**: Контент вынесен в отдельный файл для удобной замены на реальный
+- [x] **TEXT-01**: Весь контент на русском языке (placeholder-текст)
+- [x] **TEXT-02**: Контент вынесен в отдельный файл для удобной замены на реальный
 
 ## v2 Requirements
 
@@ -86,9 +86,9 @@ Deferred to future release. Tracked but not in current roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TEXT-01 | Phase 1 | Pending |
-| TEXT-02 | Phase 1 | Pending |
-| LAYOUT-03 | Phase 1 | Pending |
+| TEXT-01 | Phase 1 | Complete |
+| TEXT-02 | Phase 1 | Complete |
+| LAYOUT-03 | Phase 1 | Complete |
 | LAYOUT-01 | Phase 2 | Pending |
 | LAYOUT-02 | Phase 2 | Pending |
 | LAYOUT-04 | Phase 2 | Pending |
@@ -113,4 +113,4 @@ Deferred to future release. Tracked but not in current roadmap.
 
 ---
 *Requirements defined: 2026-03-11*
-*Last updated: 2026-03-11 after roadmap creation — all 19 requirements mapped*
+*Last updated: 2026-03-11 after 01-01 execution — TEXT-01, TEXT-02, LAYOUT-03 complete*

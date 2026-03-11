@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-03-11)
 ## Current Position
 
 Phase: 1 of 4 (Foundation)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-03-11 — Roadmap created, ready for Phase 1 planning
+Plan: 1 of 4 in current phase
+Status: In progress
+Last activity: 2026-03-11 — Plan 01-01 complete: Vite scaffold, content module, SCSS tokens
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 6%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: —
-- Total execution time: 0 hours
+- Total plans completed: 1
+- Average duration: 4 min
+- Total execution time: 0.07 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 01-foundation | 1 | 4 min | 4 min |
 
 **Recent Trend:**
-- Last 5 plans: —
+- Last 5 plans: 4 min
 - Trend: —
 
 *Updated after each plan completion*
@@ -42,8 +42,9 @@ Progress: [░░░░░░░░░░] 0%
 Decisions are logged in PROJECT.md Key Decisions table.
 Recent decisions affecting current work:
 
-- React SPA + Vite 7 + TypeScript + Tailwind CSS v4 confirmed as stack (see research/STACK.md)
-- Content-first architecture: all Russian copy in `content/index.ts` before any section JSX
+- SASS over Tailwind CSS — more control over styles, per project requirement (01-01)
+- Content-first architecture: all Russian copy in `content/index.ts` before any section JSX (01-01)
+- SCSS @use directive (not @import) for modern Sass module system (01-01)
 - Contact form strictly 3 fields; messenger buttons are primary CTA
 
 ### Pending Todos
@@ -59,5 +60,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-11
-Stopped at: Roadmap created — Phase 1 ready to plan
+Stopped at: Completed 01-01-PLAN.md — Foundation scaffold complete
 Resume file: None
