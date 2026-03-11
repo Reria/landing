@@ -1,0 +1,18 @@
+@use 'variables' as *;
+
+.section-wrapper {
+  padding: $spacing-section 0;
+  max-width: 100%;
+  overflow-x: hidden;
+
+  &:nth-child(even) {
+    background: $brand-cream;
+  }
+}
+
+.section-wrapper__container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-container;
+  width: 100%;
+}

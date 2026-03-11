@@ -1,0 +1,48 @@
+@use 'variables' as *;
+
+.messenger-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.messenger-buttons__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.messenger-buttons__btn--whatsapp {
+  background: #25d366;
+  color: $white;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.messenger-buttons__btn--telegram {
+  background: #0088cc;
+  color: $white;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+@media (max-width: $breakpoint-md) {
+  .messenger-buttons {
+    flex-direction: column;
+  }
+
+  .messenger-buttons__btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}

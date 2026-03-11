@@ -1,4 +1,4 @@
-import { useEffect, RefObject } from 'react';
+import { useEffect, type RefObject } from 'react';
 
 export function useOutsideClick(
   ref: RefObject<HTMLElement | null>,
