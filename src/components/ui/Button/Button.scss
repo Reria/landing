@@ -1,0 +1,42 @@
+@use 'variables' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: background-color 0.2s;
+  letter-spacing: 0.02em;
+}
+
+.btn--primary {
+  background: $brand-gold;
+  color: $white;
+
+  &:hover {
+    background: darken($brand-gold, 10%);
+  }
+}
+
+.btn--secondary {
+  background: transparent;
+  color: $brand-navy;
+  border: 2px solid $brand-navy;
+
+  &:hover {
+    background: $brand-navy;
+    color: $white;
+  }
+}
+
+@media (max-width: $breakpoint-md) {
+  .btn {
+    width: 100%;
+  }
+}
