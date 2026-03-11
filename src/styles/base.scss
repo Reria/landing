@@ -10,6 +10,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: $header-height;
   font-family: $font-body;
   font-size: $font-size-body;
   color: $neutral-700;
