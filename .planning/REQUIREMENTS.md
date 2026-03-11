@@ -10,7 +10,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Layout & Navigation
 
 - [x] **LAYOUT-01**: Sticky header с навигацией по секциям через anchor-ссылки
-- [ ] **LAYOUT-02**: Mobile-first адаптивная верстка (десктоп + мобильные устройства)
+- [x] **LAYOUT-02**: Mobile-first адаптивная верстка (десктоп + мобильные устройства)
 - [x] **LAYOUT-03**: Профессиональный сдержанный дизайн, подходящий юридической тематике
 - [x] **LAYOUT-04**: Бургер-меню на мобильных устройствах
 
@@ -90,7 +90,7 @@ Deferred to future release. Tracked but not in current roadmap.
 | TEXT-02 | Phase 1 | Complete |
 | LAYOUT-03 | Phase 1 | Complete |
 | LAYOUT-01 | Phase 2 | Complete |
-| LAYOUT-02 | Phase 2 | Pending |
+| LAYOUT-02 | Phase 2 | Complete |
 | LAYOUT-04 | Phase 2 | Complete |
 | HERO-01 | Phase 3 | Pending |
 | HERO-02 | Phase 3 | Pending |
