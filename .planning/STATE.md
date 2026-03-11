@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-01-PLAN.md — Foundation scaffold complete
-last_updated: "2026-03-11T19:56:30.525Z"
+stopped_at: Completed 02-01-PLAN.md — test infrastructure and SCSS loadPaths
+last_updated: "2026-03-11T20:30:33.650Z"
 last_activity: "2026-03-11 — Plan 01-01 complete: Vite scaffold, content module, SCSS tokens"
 progress:
   total_phases: 4
   completed_phases: 1
-  total_plans: 1
-  completed_plans: 1
+  total_plans: 5
+  completed_plans: 2
   percent: 6
 ---
 
@@ -50,6 +50,7 @@ Progress: [█░░░░░░░░░] 6%
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 02-ui-primitives P01 | 2min | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -62,6 +63,9 @@ Recent decisions affecting current work:
 - Content-first architecture: all Russian copy in `content/index.ts` before any section JSX (01-01)
 - SCSS @use directive (not @import) for modern Sass module system (01-01)
 - Contact form strictly 3 fields; messenger buttons are primary CTA
+- [Phase 02-01]: passWithNoTests: true added — vitest 4.x exits code 1 with no test files, breaking CI before any tests exist
+- [Phase 02-01]: SCSS loadPaths: ./src/styles — components use @use 'variables' as * without relative path traversal
+- [Phase 02-01]: \-height defined in shared variables.scss — single source of truth for header height and scroll-padding-top
 
 ### Pending Todos
 
@@ -75,6 +79,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-11
-Stopped at: Completed 01-01-PLAN.md — Foundation scaffold complete
+Last session: 2026-03-11T20:30:33.647Z
+Stopped at: Completed 02-01-PLAN.md — test infrastructure and SCSS loadPaths
 Resume file: None
