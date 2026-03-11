@@ -41,7 +41,7 @@ Plans:
   2. A hamburger menu appears on mobile and toggles open/closed showing the same navigation links
   3. Button, Card, SectionWrapper, and MessengerButtons components render correctly in isolation with their prop variants
   4. The layout is verifiably responsive: no horizontal overflow at 375px viewport width
-**Plans:** 1/4 plans executed
+**Plans:** 2/4 plans executed
 Plans:
 - [ ] 02-01-PLAN.md — Install Vitest + RTL, configure SCSS loadPaths, add $header-height token
 - [ ] 02-02-PLAN.md — Header component with sticky nav, hamburger menu, and accessibility
@@ -79,6 +79,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete | 2026-03-11 |
-| 2. UI Primitives | 1/4 | In Progress|  |
+| 2. UI Primitives | 2/4 | In Progress|  |
 | 3. Sections | 0/TBD | Not started | - |
 | 4. Assembly and Deploy | 0/TBD | Not started | - |
