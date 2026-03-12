@@ -4,8 +4,9 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: $white;
-  border-bottom: 1px solid $neutral-100;
+  background: rgba($white, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid $neutral-200;
   height: $header-height;
   display: flex;
   align-items: center;
@@ -19,6 +20,8 @@
   font-size: 1.25rem;
   font-weight: 700;
   text-decoration: none;
+  position: relative;
+  z-index: 301;
 }
 
 .header__hamburger {
@@ -29,27 +32,82 @@
   flex-direction: column;
   gap: 5px;
   padding: 0.5rem;
+  position: relative;
+  z-index: 301;
 
   span {
     display: block;
     width: 24px;
     height: 2px;
     background: $brand-navy;
-    transition: transform 0.3s;
+    transition: all 0.3s ease;
+    transform-origin: center;
   }
 }
 
-.header__nav {
+.header__hamburger[aria-expanded='true'] {
+  span {
+    background: $white;
+  }
+
+  span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  span:nth-child(2) {
+    opacity: 0;
+  }
+
+  span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+// Actions wrapper (lang toggle + hamburger) for mobile
+.header__actions {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 301;
+}
+
+// Language toggle
+.header__lang-toggle {
+  border: 1.5px solid $brand-navy;
+  background: transparent;
+  color: $brand-navy;
+  font-family: $font-body;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  line-height: 1;
+
+  &:hover {
+    background: $brand-navy;
+    color: $white;
+  }
+}
+
+// Desktop nav
+.header__nav--desktop {
   display: flex;
   gap: 2rem;
   align-items: center;
 
   a {
     color: $neutral-700;
+    font-family: $font-body;
     font-size: 0.875rem;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     text-decoration: none;
+    transition: color 0.2s;
 
     &:hover {
       color: $brand-gold;
@@ -57,31 +115,61 @@
   }
 }
 
+// Mobile fullscreen menu — rendered outside header, no sticky/fixed conflict
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: linear-gradient(135deg, $brand-navy 0%, $brand-navy-light 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu__nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+
+  a {
+    color: $white;
+    font-family: $font-body;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: color 0.2s;
+
+    &:hover {
+      color: $brand-gold-light;
+    }
+  }
+}
+
 @media (max-width: #{$breakpoint-md - 1px}) {
+  .header__actions {
+    display: flex;
+  }
+
   .header__hamburger {
     display: flex;
   }
 
-  .header__nav {
+  .header__nav--desktop {
     display: none;
-    position: fixed;
-    top: $header-height;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: $white;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 2rem;
-    z-index: 99;
-
-    a {
-      font-size: 1.25rem;
-    }
   }
 
-  .header__nav--open {
-    display: flex;
+  // In mobile menu overlay, make the toggle light
+  .header__actions .header__lang-toggle {
+    border-color: $brand-navy;
+    color: $brand-navy;
+  }
+}
+
+@media (min-width: $breakpoint-md) {
+  .mobile-menu {
+    display: none;
   }
 }

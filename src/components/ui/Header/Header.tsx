@@ -1,15 +1,17 @@
-import { useState, useRef, useEffect } from 'react';
-import { content } from '../../../content/index';
+import { useState, useRef, useEffect, useCallback } from 'react';
+import { useContent, useLanguage } from '../../../context/LanguageContext';
 import { useOutsideClick } from '../../../hooks/useOutsideClick';
+import { smoothScrollTo } from '../../../utils/smoothScroll';
 import './Header.scss';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const headerRef = useRef<HTMLElement | null>(null);
+  const wrapperRef = useRef<HTMLDivElement | null>(null);
+  const content = useContent();
+  const { lang, toggleLang } = useLanguage();
 
-  useOutsideClick(headerRef, () => setMenuOpen(false), menuOpen);
+  useOutsideClick(wrapperRef, () => setMenuOpen(false), menuOpen);
 
-  // Escape key handler
   useEffect(() => {
     if (!menuOpen) return;
     const onKey = (e: KeyboardEvent) => {
@@ -19,7 +21,6 @@ export function Header() {
     return () => document.removeEventListener('keydown', onKey);
   }, [menuOpen]);
 
-  // Body scroll lock
   useEffect(() => {
     document.body.style.overflow = menuOpen ? 'hidden' : '';
     return () => {
@@ -27,34 +28,71 @@ export function Header() {
     };
   }, [menuOpen]);
 
+  const handleNavClick = useCallback((e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault();
+    setMenuOpen(false);
+    setTimeout(() => smoothScrollTo(href), menuOpen ? 150 : 0);
+  }, [menuOpen]);
+
   return (
-    <header ref={headerRef} className="header">
-      <a href="/" className="header__brand">
-        Юрист в ОАЭ
-      </a>
+    <div ref={wrapperRef}>
+      <header className="header">
+        <a href="/" className="header__brand">
+          {content.brand}
+        </a>
 
-      <button
-        className="header__hamburger"
-        aria-expanded={menuOpen}
-        aria-label={menuOpen ? 'Закрыть меню' : 'Открыть меню'}
-        onClick={() => setMenuOpen((prev) => !prev)}
-      >
-        <span />
-        <span />
-        <span />
-      </button>
-
-      <nav className={`header__nav${menuOpen ? ' header__nav--open' : ''}`}>
-        {content.nav.links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            onClick={() => setMenuOpen(false)}
+        <div className="header__actions">
+          <button
+            className="header__lang-toggle"
+            onClick={toggleLang}
+            aria-label={lang === 'ru' ? 'Switch to English' : 'Переключить на русский'}
           >
-            {link.label}
-          </a>
-        ))}
-      </nav>
-    </header>
+            {lang === 'ru' ? 'EN' : 'RU'}
+          </button>
+
+          <button
+            className="header__hamburger"
+            aria-expanded={menuOpen}
+            aria-label={menuOpen ? 'Закрыть меню' : 'Открыть меню'}
+            onClick={() => setMenuOpen((prev) => !prev)}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+        </div>
+
+        <nav className="header__nav header__nav--desktop">
+          <button
+            className="header__lang-toggle"
+            onClick={toggleLang}
+            aria-label={lang === 'ru' ? 'Switch to English' : 'Переключить на русский'}
+          >
+            {lang === 'ru' ? 'EN' : 'RU'}
+          </button>
+          {content.nav.links.map((link) => (
+            <a key={link.href} href={link.href} onClick={(e) => handleNavClick(e, link.href)}>
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </header>
+
+      {menuOpen && (
+        <div className="mobile-menu">
+          <nav className="mobile-menu__nav">
+            {content.nav.links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={(e) => handleNavClick(e, link.href)}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      )}
+    </div>
   );
 }

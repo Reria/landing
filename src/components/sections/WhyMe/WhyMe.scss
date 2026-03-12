@@ -1,0 +1,59 @@
+@use 'variables' as *;
+
+.why-me__heading {
+  font-family: $font-heading;
+  color: $brand-navy;
+  font-size: $font-size-section;
+  margin-bottom: 2.5rem;
+  text-align: center;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: $brand-gold;
+    margin: 0.75rem auto 0;
+  }
+}
+
+.why-me__list {
+  list-style: none;
+  max-width: 750px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.why-me__item {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding: 1.25rem 1.5rem;
+  background: $white;
+  border-radius: 12px;
+  border-left: 3px solid $brand-gold;
+  box-shadow: $shadow-sm;
+  transition: box-shadow 0.2s;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.why-me__number {
+  font-family: $font-heading;
+  color: $brand-gold;
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  line-height: 1.4;
+  min-width: 2rem;
+}
+
+.why-me__text {
+  color: $neutral-700;
+  line-height: 1.6;
+  font-size: 1.0625rem;
+}

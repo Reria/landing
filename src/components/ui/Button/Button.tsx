@@ -4,14 +4,14 @@ interface ButtonProps {
   children: React.ReactNode;
   variant?: 'primary' | 'secondary';
   href?: string;
-  onClick?: () => void;
+  onClick?: (e: React.MouseEvent) => void;
   type?: 'button' | 'submit';
 }
 
 export function Button({ children, variant = 'primary', href, onClick, type = 'button' }: ButtonProps) {
   if (href) {
     return (
-      <a href={href} className={`btn btn--${variant}`}>
+      <a href={href} className={`btn btn--${variant}`} onClick={onClick}>
         {children}
       </a>
     );

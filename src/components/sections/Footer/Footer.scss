@@ -1,0 +1,55 @@
+@use 'variables' as *;
+
+.footer {
+  background: linear-gradient(135deg, $brand-navy 0%, darken($brand-navy, 5%) 100%);
+  color: rgba($white, 0.7);
+  padding: 3rem 0 1.5rem;
+}
+
+.footer__container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-container;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.footer__logo {
+  font-family: $font-heading;
+  color: $white;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.footer__tagline {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.footer__contacts {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer__link {
+  color: $brand-gold-light;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  transition: color 0.2s;
+
+  &:hover {
+    color: lighten($brand-gold-light, 15%);
+  }
+}
+
+.footer__copyright {
+  font-size: 0.8125rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba($white, 0.1);
+  width: 100%;
+}
